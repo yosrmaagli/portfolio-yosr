@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Yosr Maagli | Ingénieure systèmes embarqués",
-    "description": "Portfolio systèmes embarqués de Yosr Maagli : firmware STM32/ESP32, smart metering, IoT industriel, validation production et dashboards."
+    "description": "Yosr Maagli, ingénieure en systèmes embarqués chez SIAME. Firmware STM32, communications G3-Hybrid, G3-PLC (CPL), RF et DLMS/COSEM, tests en Python."
   },
   "nav": {
     "items": [
@@ -103,7 +103,7 @@
   "hero": {
     "title": "Ingénieure en",
     "specialty": "systèmes embarqués",
-    "lede": "Chez SIAME, je développe en C/C++ le firmware de compteurs électriques intelligents sur STM32. Je crée aussi des outils Python pour automatiser les tests en production.",
+    "lede": "Chez SIAME, je développe en C/C++ le firmware de compteurs intelligents sur STM32. J’automatise en Python les tests des liaisons G3-PLC (CPL) et radio (RF) sur un réseau G3-Hybrid.",
     "status": "R&D chez SIAME",
     "location": "Grombalia, Tunisie"
   },
@@ -316,7 +316,7 @@
     "items": {
       "siame_engineer": {
         "title": "Ingénieure en développement logiciel",
-        "html": "<p>Je développe et valide le firmware en C/C++ de compteurs électriques intelligents sur STM32.</p><ul><li>J’intègre le logiciel sur les cartes et je diagnostique les défauts de communication sur le matériel.</li><li>Je travaille sur la connexion des compteurs au réseau et leur suivi avec DLMS/COSEM, G3-PLC, les liaisons radio et l’UART optique.</li><li>Je développe des outils Python pour automatiser les tests et suivre les compteurs en temps réel en production.</li></ul>",
+        "html": "<p>Je développe et valide en C/C++ le firmware de compteurs électriques intelligents sur STM32.</p><ul><li>J’ai adapté le firmware d’un compteur de référence pour coordonner un réseau G3-Hybrid. Sur le banc, je teste séparément les liaisons par courant porteur en ligne (G3-PLC, ou CPL) et par radiofréquence (RF).</li><li>J’ai développé une application Python qui suit les connexions en temps réel, repère chaque compteur sur le banc et consigne les résultats CPL et RF dans un rapport par lot.</li><li>Pour diagnostiquer les défauts de communication, je compare les échanges DLMS/COSEM sur le port optique UART, le comportement du firmware et les mesures à l’oscilloscope.</li></ul>",
         "startDate": "Sept. 2026",
         "endDate": "Aujourd’hui",
         "place": "SIAME · R&D, comptage intelligent"
@@ -393,7 +393,7 @@
       "uart": {
         "title": "UART",
         "shortHtml": "Communication série et debug.",
-        "longHtml": "Interfaces de commandes, timing de réception UART, diagnostics série, buffers, trames et debug de communication optique."
+        "longHtml": "Sur le port optique du compteur, j’ai utilisé Docklight pour analyser les trames et ST-LINK pour déboguer le STM32. J’ai identifié puis corrigé un problème de synchronisation de l’interruption de réception UART."
       },
       "rs232rs485": {
         "title": "RS232 / RS485",
@@ -508,7 +508,27 @@
       "smartMetering": {
         "title": "Smart metering",
         "shortHtml": "Firmware et validation compteur électrique STM32.",
-        "longHtml": "Métrologie STPM33, timing HSE/RTC, contrôle relais, gestion charges connectées, enregistrements Flash et validation CRC32."
+        "longHtml": "Je travaille sur la communication des compteurs STM32 en G3-Hybrid, les essais CPL et RF et le diagnostic DLMS/COSEM. Mon projet de fin d’études portait aussi sur la métrologie STPM33, le pilotage du relais, la sérialisation et le contrôle CRC32 des données en mémoire Flash."
+      },
+      "g3Hybrid": {
+        "title": "G3-Hybrid",
+        "shortHtml": "J’ai adapté le firmware d’un compteur de référence pour coordonner le réseau G3-Hybrid du banc de test.",
+        "longHtml": "J’ai adapté le firmware d’un compteur de référence pour coordonner le réseau G3-Hybrid du banc de test. Mon application Python suit les connexions en temps réel et associe chaque compteur à sa position sur le banc."
+      },
+      "g3Plc": {
+        "title": "G3-PLC (CPL)",
+        "shortHtml": "Sur le banc de production, je vérifie que chaque compteur rejoint le réseau par courant porteur en ligne (CPL) avec G3-PLC.",
+        "longHtml": "Sur le banc de production, je vérifie que chaque compteur rejoint le réseau par courant porteur en ligne (CPL) avec G3-PLC. Le résultat du test CPL reste distinct du résultat radio pour identifier la liaison en défaut."
+      },
+      "radioFrequency": {
+        "title": "Radiofréquence (RF)",
+        "shortHtml": "Un compteur peut réussir son test CPL et échouer en radiofréquence.",
+        "longHtml": "Un compteur peut réussir son test CPL et échouer en radiofréquence. Je teste la liaison RF séparément et je consigne les deux résultats par compteur dans le rapport de lot. Lors de mon projet de fin d’études, j’ai aussi travaillé sur l’étalonnage en fréquence RF/W-MBus."
+      },
+      "dlmsCosem": {
+        "title": "DLMS/COSEM",
+        "shortHtml": "Pour diagnostiquer un défaut de communication, j’analyse les échanges DLMS/COSEM sur le port optique UART du compteur.",
+        "longHtml": "Pour diagnostiquer un défaut de communication, j’analyse les échanges DLMS/COSEM sur le port optique UART du compteur. Je compare les trames avec le comportement du firmware STM32 et les signaux mesurés à l’oscilloscope."
       }
     }
   },
@@ -600,7 +620,10 @@
     "factory_tests": "Tests usine",
     "flash_crc": "Flash + CRC32",
     "dlms": "DLMS/COSEM",
-    "g3plc": "G3-PLC",
-    "python": "Python"
+    "g3plc": "G3-PLC (CPL)",
+    "python": "Python",
+    "g3hybrid": "G3-Hybrid",
+    "radio": "Radiofréquence (RF)",
+    "optical": "UART optique"
   }
 }

@@ -36,6 +36,30 @@ export const skills = [
     longHtmlKey: 'skills.items.arduino.longHtml',
   },
   {
+    id: 'g3-hybrid',
+    titleKey: 'skills.items.g3Hybrid.title',
+    shortHtmlKey: 'skills.items.g3Hybrid.shortHtml',
+    longHtmlKey: 'skills.items.g3Hybrid.longHtml',
+  },
+  {
+    id: 'g3-plc',
+    titleKey: 'skills.items.g3Plc.title',
+    shortHtmlKey: 'skills.items.g3Plc.shortHtml',
+    longHtmlKey: 'skills.items.g3Plc.longHtml',
+  },
+  {
+    id: 'rf',
+    titleKey: 'skills.items.radioFrequency.title',
+    shortHtmlKey: 'skills.items.radioFrequency.shortHtml',
+    longHtmlKey: 'skills.items.radioFrequency.longHtml',
+  },
+  {
+    id: 'dlms-cosem',
+    titleKey: 'skills.items.dlmsCosem.title',
+    shortHtmlKey: 'skills.items.dlmsCosem.shortHtml',
+    longHtmlKey: 'skills.items.dlmsCosem.longHtml',
+  },
+  {
     id: 'uart',
     titleKey: 'skills.items.uart.title',
     shortHtmlKey: 'skills.items.uart.shortHtml',
@@ -191,7 +215,21 @@ export const skillSections = [
   {
     id: 'communication-protocols',
     titleKey: 'skills.sections.communicationProtocols',
-    itemIds: ['uart', 'rs232-rs485', 'spi', 'can', 'i2c', 'modbus', 'tcp-ip', 'mqtt', 'http-wifi'],
+    itemIds: [
+      'g3-hybrid',
+      'g3-plc',
+      'rf',
+      'dlms-cosem',
+      'uart',
+      'rs232-rs485',
+      'spi',
+      'can',
+      'i2c',
+      'modbus',
+      'tcp-ip',
+      'mqtt',
+      'http-wifi',
+    ],
   },
   {
     id: 'software-tools',

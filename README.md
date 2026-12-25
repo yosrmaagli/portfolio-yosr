@@ -2,7 +2,7 @@
 
 [Live portfolio](https://yosr-maagli.web.app/) · [Projets en français](https://yosr-maagli.web.app/?lang=fr#projects) · [CV (PDF)](https://yosr-maagli.web.app/Yosr-Maagli-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/yosr-maagli-5068b7286/)
 
-I develop C/C++ firmware for STM32 smart electricity meters at SIAME and build Python tools for production testing.
+I develop C/C++ firmware for STM32 smart electricity meters at SIAME. I work on G3-Hybrid networks, test G3-PLC and RF links separately with Python, and diagnose DLMS/COSEM communication faults over optical UART.
 This repository contains the English and French versions of my portfolio, built with React, Vite, Chakra UI and i18next.
 
 [![Portfolio preview showing Yosr Maagli and the projects section](docs/portfolio-preview.png)](https://yosr-maagli.web.app/)
@@ -92,7 +92,7 @@ year and the photo credit with each project. See [the photo credits](docs/visuel
   Search and filters persist in the URL (`q`, `category`, and `skill`).
 - Direct project links such as
   `/?project=drone-dashboard#projects` support refresh and browser back/forward.
-- Explore all 30 skills in keyboard-accessible dialogs, with links to related
+- Explore all 34 skills in keyboard-accessible dialogs, with links to related
   projects or professional experience.
 - Copy email/project links, or use native sharing when available. Shared project
   links include the selected language. Failed/cancelled shares are handled.

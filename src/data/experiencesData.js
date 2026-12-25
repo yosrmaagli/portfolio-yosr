@@ -12,8 +12,11 @@ export const experiences = [
     skills: [
       'skill_tags.c_programming',
       'skill_tags.stm32',
-      'skill_tags.dlms',
+      'skill_tags.g3hybrid',
       'skill_tags.g3plc',
+      'skill_tags.radio',
+      'skill_tags.dlms',
+      'skill_tags.optical',
       'skill_tags.python',
     ],
   },

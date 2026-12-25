@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Yosr Maagli | Embedded Systems Engineer",
-    "description": "Embedded systems portfolio for Yosr Maagli, focused on STM32/ESP32 firmware, smart metering, industrial IoT, production validation, and dashboards."
+    "description": "Yosr Maagli, embedded software engineer at SIAME. STM32 firmware, G3-Hybrid, G3-PLC, RF and DLMS/COSEM communications, Python test automation."
   },
   "nav": {
     "items": [
@@ -103,7 +103,7 @@
   "hero": {
     "title": "Embedded systems",
     "specialty": "engineer",
-    "lede": "At SIAME, I write C/C++ firmware for STM32-based smart electricity meters. I also build Python tools to automate testing on the production line.",
+    "lede": "At SIAME, I write C/C++ firmware for STM32 smart meters. I use Python to automate power line (G3-PLC) and radio (RF) tests on a G3-Hybrid network.",
     "status": "R&D at SIAME",
     "location": "Grombalia, Tunisia"
   },
@@ -316,7 +316,7 @@
     "items": {
       "siame_engineer": {
         "title": "Software Development Engineer",
-        "html": "<p>I develop and validate C/C++ firmware for STM32-based smart electricity meters.</p><ul><li>I integrate firmware with the hardware and diagnose communication faults on the boards.</li><li>I work on network joining and meter monitoring using DLMS/COSEM, G3-PLC, radio and optical UART.</li><li>I build Python tools for automated testing and real-time monitoring on the production line.</li></ul>",
+        "html": "<p>I develop and validate C/C++ firmware for STM32 smart electricity meters.</p><ul><li>I adapted the firmware of a reference meter to coordinate a G3-Hybrid network. On the test bench, I check power line communication (G3-PLC) and radio frequency (RF) links separately.</li><li>I built a Python application that tracks network joins in real time, maps each meter to its bench position and records both test results in a batch report.</li><li>To diagnose communication faults, I compare DLMS/COSEM exchanges over optical UART with firmware behavior and oscilloscope readings.</li></ul>",
         "startDate": "Sep 2026",
         "endDate": "Present",
         "place": "SIAME · Smart Metering R&D"
@@ -393,7 +393,7 @@
       "uart": {
         "title": "UART",
         "shortHtml": "Serial communication and debugging.",
-        "longHtml": "Command interfaces, UART reception timing, serial diagnostics, buffers, framing and optical communication debugging."
+        "longHtml": "I used Docklight to inspect messages on the optical port and ST-LINK to debug the STM32. I traced a communication fault to the timing of the UART receive interrupt and corrected it in firmware."
       },
       "rs232rs485": {
         "title": "RS232 / RS485",
@@ -508,7 +508,27 @@
       "smartMetering": {
         "title": "Smart metering",
         "shortHtml": "STM32 electricity meter firmware and validation.",
-        "longHtml": "STPM33 metrology, HSE/RTC timing, relay control, connected-load management, Flash records and CRC32 validation."
+        "longHtml": "I work on G3-Hybrid connectivity, separate power line and radio tests, and DLMS/COSEM diagnostics for STM32 electricity meters. My final-year project also covered STPM33 metrology, relay control, serialization and CRC32 validation of Flash records."
+      },
+      "g3Hybrid": {
+        "title": "G3-Hybrid",
+        "shortHtml": "I adapted the firmware of a reference meter to coordinate the G3-Hybrid network on our test bench.",
+        "longHtml": "I adapted the firmware of a reference meter to coordinate the G3-Hybrid network on our test bench. My Python application tracks connections in real time and maps each meter to its position on the bench."
+      },
+      "g3Plc": {
+        "title": "G3-PLC (PLC)",
+        "shortHtml": "I test whether each meter joins the network over the power line using G3-PLC.",
+        "longHtml": "I test whether each meter joins the network over the power line using G3-PLC. Recording the power line communication (PLC) result separately from the radio test helps identify which link failed."
+      },
+      "radioFrequency": {
+        "title": "Radio frequency (RF)",
+        "shortHtml": "A meter can pass the power line test and still fail its radio test.",
+        "longHtml": "A meter can pass the power line test and still fail its radio test. I check the RF link separately and record both results for each meter in the batch report. My final-year project also involved RF frequency calibration for Wireless M-Bus (W-MBus)."
+      },
+      "dlmsCosem": {
+        "title": "DLMS/COSEM",
+        "shortHtml": "I inspect DLMS/COSEM exchanges on the optical UART port of the meter.",
+        "longHtml": "I inspect DLMS/COSEM exchanges on the optical UART port of the meter. To trace a communication fault, I compare the messages with the behavior of the STM32 firmware and the signals measured on an oscilloscope."
       }
     }
   },
@@ -600,7 +620,10 @@
     "factory_tests": "Factory tests",
     "flash_crc": "Flash + CRC32",
     "dlms": "DLMS/COSEM",
-    "g3plc": "G3-PLC",
-    "python": "Python"
+    "g3plc": "G3-PLC (PLC)",
+    "python": "Python",
+    "g3hybrid": "G3-Hybrid",
+    "radio": "Radio frequency (RF)",
+    "optical": "Optical UART"
   }
 }

@@ -38,6 +38,11 @@ test('the current SIAME position and downloadable CV are available in both langu
     const current = page.locator('.experience-card').first()
     await expect(current.getByRole('heading')).toHaveText(job)
     await expect(current).toContainText('SIAME')
+    for (const term of ['G3-Hybrid', 'G3-PLC', 'RF', 'DLMS/COSEM', 'UART']) {
+      await expect(current).toContainText(term)
+      await expect(page.locator('#skills')).toContainText(term)
+    }
+    await expect(current).toContainText(lang === 'fr' ? 'CPL' : 'power line')
     const pending = page.waitForEvent('download')
     await page.getByRole('link', { name: label, exact: true }).click()
     const download = await pending

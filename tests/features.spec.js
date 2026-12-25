@@ -57,7 +57,7 @@ test('all skills expose details with keyboard focus and links to relevant work',
   test.setTimeout(90000)
   await page.goto('/#skills')
   const buttons = page.locator('.skill-button')
-  await expect(buttons).toHaveCount(30)
+  await expect(buttons).toHaveCount(34)
   for (const button of await buttons.all()) {
     const title = (await button.textContent()).replace(/\+$/, '')
     await button.click()
@@ -256,7 +256,7 @@ test('expanded features remain accessible in both languages and at phone widths'
     await page.emulateMedia({ media: 'print' })
     await expect(page.locator('.email-composer')).not.toBeVisible()
     await expect(page.locator('.project-search')).not.toBeVisible()
-    await expect(page.locator('.skill-button')).toHaveCount(30)
+    await expect(page.locator('.skill-button')).toHaveCount(34)
     await page.emulateMedia({ media: 'screen' })
   }
 })
