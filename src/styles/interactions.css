@@ -1,0 +1,347 @@
+.project-toolbar {
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.project-search {
+  min-width: 0;
+}
+.email-composer label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.portfolio-input {
+  min-height: 48px;
+  border-color: var(--line-strong) !important;
+  background: var(--surface) !important;
+  color: var(--ink) !important;
+  font-size: 16px !important;
+}
+.portfolio-input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.portfolio-input:focus-visible {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 1px var(--accent) !important;
+}
+.portfolio-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+.active-skill-filter {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+.active-skill-filter p {
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.project-empty {
+  padding: clamp(24px, 5vw, 48px);
+  border: 1px dashed var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface-soft);
+}
+.project-empty p {
+  margin: 12px 0 20px;
+  color: var(--muted);
+  max-width: 55ch;
+}
+.skill-button {
+  min-height: 44px;
+  height: auto !important;
+  max-width: 100%;
+  padding: 8px 10px !important;
+  gap: 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px !important;
+  background: var(--surface) !important;
+  color: var(--ink) !important;
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  white-space: normal !important;
+  text-align: left;
+  line-height: 1.5 !important;
+}
+.skill-button span {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 1rem;
+}
+.skill-button:hover {
+  border-color: var(--accent);
+}
+.related-projects {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  margin-top: 24px;
+}
+.related-projects > p {
+  color: var(--muted);
+}
+.related-project-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+.related-project-link svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+.related-project-link:hover {
+  border-color: var(--accent);
+}
+.email-composer {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.email-composer .chakra-accordion__button {
+  min-height: 48px;
+  padding-inline: 0;
+  gap: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.email-composer .chakra-accordion__panel {
+  padding: 12px 0 0;
+}
+.contact-card .email-composer p,
+.email-composer .chakra-form__helper-text {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+.email-composer textarea {
+  resize: vertical;
+}
+.email-composer select option {
+  background: var(--surface);
+  color: var(--ink);
+}
+.draft-preview {
+  padding: 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.contact-card .draft-preview p {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.contact-card .draft-preview p[role='status'] {
+  color: var(--accent);
+  font-weight: 700;
+}
+.email-composer .primary-action,
+.email-composer .secondary-action,
+.skill-modal .primary-action {
+  white-space: normal !important;
+  height: auto !important;
+  min-height: 44px;
+  padding-block: 10px !important;
+  text-align: center;
+}
+
+.project-filters {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.filter-button {
+  border-radius: 7px !important;
+  color: var(--muted) !important;
+}
+.project-load-notice {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.project-dialog-actions {
+  gap: 10px;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.dialog-close-action {
+  margin-left: auto;
+}
+.project-modal .chakra-modal__body {
+  overscroll-behavior: contain;
+}
+.project-modal .chakra-modal__body:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+.mobile-drawer {
+  max-width: min(100vw, 360px) !important;
+}
+.mobile-drawer .chakra-modal__header {
+  padding-top: max(20px, env(safe-area-inset-top));
+  padding-right: 56px;
+}
+.mobile-drawer .chakra-modal__close-btn {
+  min-width: 44px;
+  min-height: 44px;
+}
+.mobile-drawer .chakra-modal__body {
+  padding-bottom: max(24px, env(safe-area-inset-bottom));
+}
+.site-footer {
+  padding: 28px 0 max(28px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+.footer-row {
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.footer-note {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+.footer-row nav a {
+  color: var(--muted);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.9rem;
+}
+.primary-action:hover {
+  filter: brightness(1.08);
+}
+.secondary-action:hover {
+  border-color: var(--accent) !important;
+}
+.text-action:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.primary-action:active,
+.secondary-action:active {
+  transform: translateY(1px);
+}
+.project-heading h3,
+.experience-card > *,
+.skill-card,
+.education-card {
+  min-width: 0;
+}
+.tag {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.contact-card .primary-action {
+  color: var(--accent-ink) !important;
+}
+.contact-card .primary-action svg {
+  color: currentColor;
+}
+
+@media (max-width: 1120px) {
+  .desktop-nav {
+    display: none !important;
+  }
+  .mobile-menu-button {
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .content-band {
+    padding: 38px 0;
+  }
+  .experience-card {
+    padding: 20px 0;
+    gap: 14px;
+  }
+  .experience-card h3,
+  .education-card h3 {
+    line-height: 1.4;
+  }
+
+  .contact-grid {
+    gap: 24px;
+  }
+  .contact-card {
+    padding: 20px;
+  }
+  .contact-email-row {
+    display: grid !important;
+    grid-template-columns: 18px minmax(0, 1fr) 44px;
+  }
+  .contact-email-row > * {
+    margin: 0 !important;
+  }
+  .contact-email-row a {
+    min-width: 0;
+  }
+  .site-footer {
+    padding-inline: 0;
+  }
+  .footer-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .project-dialog-actions > a,
+  .project-dialog-actions > button {
+    flex: 1 1 auto;
+    font-size: 0.8rem !important;
+  }
+  .project-dialog-actions .dialog-close-action {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+  .project-modal .chakra-modal__footer {
+    padding: 12px 20px max(12px, env(safe-area-inset-bottom)) !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .nav-wrap {
+    gap: 8px;
+  }
+  .brand-mark {
+    gap: 7px;
+  }
+  .brand-mark span {
+    font-size: 0.82rem;
+  }
+  .education-card,
+  .education-card-main {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  .milestone-facts {
+    grid-template-columns: 1fr;
+  }
+  .milestone-fact {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+  }
+  .milestone-fact strong {
+    margin-top: 0;
+  }
+}

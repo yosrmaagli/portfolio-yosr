@@ -1,0 +1,606 @@
+{
+  "meta": {
+    "title": "Yosr Maagli | Embedded Systems Engineer",
+    "description": "Embedded systems portfolio for Yosr Maagli, focused on STM32/ESP32 firmware, smart metering, industrial IoT, production validation, and dashboards."
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "Projects",
+        "href": "#projects"
+      },
+      {
+        "label": "Experience",
+        "href": "#experience"
+      },
+      {
+        "label": "Skills",
+        "href": "#skills"
+      },
+      {
+        "label": "Education",
+        "href": "#education"
+      },
+      {
+        "label": "Milestone",
+        "href": "#milestone"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "label": "Main navigation",
+    "footer": "Footer navigation",
+    "allItems": [
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "Projects",
+        "href": "#projects"
+      },
+      {
+        "label": "Experience",
+        "href": "#experience"
+      },
+      {
+        "label": "Skills",
+        "href": "#skills"
+      },
+      {
+        "label": "Education",
+        "href": "#education"
+      },
+      {
+        "label": "Leadership & activities",
+        "href": "#leadership"
+      },
+      {
+        "label": "Milestone",
+        "href": "#milestone"
+      },
+      {
+        "label": "Languages & strengths",
+        "href": "#profile"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "sidebar": {
+    "skills": "Skills",
+    "projects": "Projects",
+    "experiences": "Experience",
+    "contact": "Contact",
+    "education": "Education",
+    "leadership": "Leadership",
+    "milestone": "Milestone",
+    "profile": "Strengths"
+  },
+  "subtitle": {
+    "role": "Embedded Systems Engineer"
+  },
+  "actions": {
+    "contact": "Contact me",
+    "viewProjects": "View projects",
+    "readCaseStudy": "View project details",
+    "close": "Close",
+    "toggleTheme": "Toggle color mode",
+    "openMenu": "Open navigation menu",
+    "copyEmail": "Copy email",
+    "skipToContent": "Skip to main content",
+    "language": "Language",
+    "home": "Yosr Maagli — home",
+    "closeMenu": "Close navigation menu",
+    "print": "Print portfolio",
+    "backToTop": "Back to top",
+    "downloadCV": "Download my CV"
+  },
+  "hero": {
+    "title": "Embedded systems",
+    "specialty": "engineer",
+    "lede": "At SIAME, I write C/C++ firmware for STM32-based smart electricity meters. I also build Python tools to automate testing on the production line.",
+    "status": "R&D at SIAME",
+    "location": "Grombalia, Tunisia"
+  },
+  "proof": {
+    "aria": "Key engineering strengths",
+    "cards": [
+      {
+        "label": "Production validation",
+        "text": "Manufacturing firmware, optical test-station commands, diagnostics, serialization, Flash records, and CRC32 checks for STM32 smart meter validation."
+      },
+      {
+        "label": "Smart metering depth",
+        "text": "STM32 smart meter work covering metrology, relays, HSE/RTC timing, STPM33 validation, RF/W-MBus, and industrial hardware debugging."
+      },
+      {
+        "label": "Industrial IoT stack",
+        "text": "Sensor projects using ESP8266/NodeMCU, Raspberry Pi Embedded Linux, Flask, SQLite, Chart.js, MQTT, and real-time dashboards."
+      },
+      {
+        "label": "Leadership and teamwork",
+        "text": "Coordinator for SKY HACK V1.0, Event Manager at Aerotronix ENISo, and organizing member for Forum ENISo-Entreprise."
+      }
+    ]
+  },
+  "experienceSection": {
+    "eyebrow": "Experience",
+    "title": "Work experience",
+    "body": "I work on embedded systems and device communications, from early prototypes to production testing."
+  },
+  "projectSection": {
+    "eyebrow": "Academic project",
+    "title": "Projects",
+    "body": "Five projects in sensing, monitoring and control, from the sensor to the dashboard.",
+    "flowAria": "System flow for {{project}}",
+    "filterLabel": "Filter projects",
+    "filters": {
+      "all": "All projects",
+      "monitoring": "Monitoring",
+      "control": "Control"
+    },
+    "count_one": "{{count}} project",
+    "count_other": "{{count}} projects",
+    "copyLink": "Copy link",
+    "linkCopied": "Project link copied",
+    "copyError": "Copy the project link from your browser’s address bar.",
+    "discuss": "Discuss this project",
+    "emailSubject": "About your project: {{project}}",
+    "loading": "Loading project…",
+    "searchLabel": "Search projects",
+    "searchPlaceholder": "Search projects",
+    "clearSearch": "Clear search",
+    "skillFilter": "Using {{skill}}",
+    "removeSkill": "Remove skill filter",
+    "noResultsTitle": "No matching projects.",
+    "noResultsBody": "Try another technology or reset the filters to see all projects.",
+    "resetFilters": "Reset filters",
+    "share": "Share",
+    "loadErrorBody": "The full view could not load. You can still read the project notes below.",
+    "illustration": "Reference photo",
+    "photoCredit": "Reference photo of similar equipment"
+  },
+  "skillsSection": {
+    "eyebrow": "Technical skills",
+    "title": "Technical skills",
+    "body": "Platforms, protocols, tools, and domains used across smart metering, production testing, sensor acquisition, and monitoring projects.",
+    "exploreHint": "Select a skill to see where I’ve used it.",
+    "relatedProjects": "Related projects",
+    "experienceHint": "Explore my professional experience for more context on this skill.",
+    "showProjects": "Show matching projects",
+    "showExperience": "View experience"
+  },
+  "educationSection": {
+    "eyebrow": "Education",
+    "title": "Education",
+    "body": "National Engineering Degree at ENISo, with preparatory studies in physics and chemistry and a final-year project defended with High Honors."
+  },
+  "leadershipSection": {
+    "eyebrow": "Leadership & activities",
+    "title": "Leadership & activities",
+    "body": "Student activities include SKY HACK V1.0 coordination, Aerotronix ENISo event management, Forum ENISo-Entreprise organization, and multilingual communication.",
+    "items": [
+      {
+        "role": "Coordinator",
+        "org": "SKY HACK V1.0",
+        "text": "Coordinated hackathon organization alongside engineering project work and student-team activity."
+      },
+      {
+        "role": "Event Manager",
+        "org": "Aerotronix ENISo",
+        "text": "Managed engineering-club events and team coordination within ENISo student activity."
+      },
+      {
+        "role": "Organizing Member",
+        "org": "Forum ENISo-Entreprise",
+        "text": "Supported organization for an ENISo enterprise forum connecting engineering students and companies."
+      }
+    ],
+    "languagesLabel": "Languages",
+    "softSkillsLabel": "Professional strengths"
+  },
+  "milestoneSection": {
+    "eyebrow": "Milestone",
+    "title": "Graduation milestone",
+    "body": "I graduated from ENISo after successfully defending my final-year project with High Honors.",
+    "facts": [
+      {
+        "label": "Year",
+        "value": "2026"
+      },
+      {
+        "label": "School",
+        "value": "ENISo"
+      },
+      {
+        "label": "Result",
+        "value": "High Honors"
+      }
+    ],
+    "proofKicker": "Final-year project • SIAME",
+    "proofTitle": "Smart meter production-validation firmware",
+    "proofBody": "Designed and developed an STM32 manufacturing layer for secure factory commands, hardware auto-tests, calibration, serialization, Flash records and CRC32 integrity checks.",
+    "proofTags": ["STM32 firmware", "Smart metering", "Production validation"],
+    "action": "View graduation post"
+  },
+  "profileSection": {
+    "eyebrow": "Languages & strengths",
+    "title": "Languages & strengths",
+    "body": "Multilingual communication and dependable work habits for engineering teams.",
+    "languagesTitle": "Languages",
+    "strengthsTitle": "Professional strengths",
+    "languages": [
+      {
+        "code": "AR",
+        "name": "Arabic",
+        "level": "Native",
+        "scale": "4/4"
+      },
+      {
+        "code": "FR",
+        "name": "French",
+        "level": "Intermediate",
+        "scale": "3/4"
+      },
+      {
+        "code": "EN",
+        "name": "English",
+        "level": "Intermediate",
+        "scale": "3/4"
+      },
+      {
+        "code": "ES",
+        "name": "Spanish",
+        "level": "Beginner",
+        "scale": "1/4"
+      }
+    ],
+    "softSkills": [
+      "Problem-solving",
+      "Teamwork",
+      "Adaptability",
+      "Leadership",
+      "Creativity",
+      "Technical curiosity",
+      "Time management"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let’s talk about your project",
+    "body": "Working on firmware, connected sensors or board testing? Send me a few details about your project and how I can help.",
+    "location": "Grombalia, Nabeul, Tunisia",
+    "copySuccess": "Email copied",
+    "copyError": "Select the email address to copy it, or click it to write a message.",
+    "languages": [
+      "Arabic native",
+      "French intermediate",
+      "English intermediate",
+      "Spanish beginner"
+    ],
+    "downloadCard": "Save contact",
+    "draft": {
+      "title": "Prepare an email",
+      "hint": "Write a draft here, then open it in your email app. Nothing is sent or saved by this website.",
+      "name": "Your name (optional)",
+      "topic": "What would you like to discuss?",
+      "message": "Your message",
+      "messageHint": "Up to 1,200 characters. You can edit the draft in your email app.",
+      "required": "Please enter a message.",
+      "prepare": "Preview email",
+      "ready": "Your draft is ready.",
+      "openEmail": "Open email app",
+      "copy": "Copy draft",
+      "copied": "Email draft copied",
+      "copyError": "Select the draft text above to copy it manually.",
+      "greeting": "Hello Yosr,",
+      "topics": {
+        "opportunity": "A job opportunity",
+        "project": "A project or collaboration",
+        "other": "Something else"
+      },
+      "subjects": {
+        "opportunity": "Job opportunity — Yosr Maagli",
+        "project": "Project discussion — Yosr Maagli",
+        "other": "Hello Yosr — portfolio enquiry"
+      }
+    }
+  },
+  "experiences": {
+    "title": "Experience",
+    "items": {
+      "siame_engineer": {
+        "title": "Software Development Engineer",
+        "html": "<p>I develop and validate C/C++ firmware for STM32-based smart electricity meters.</p><ul><li>I integrate firmware with the hardware and diagnose communication faults on the boards.</li><li>I work on network joining and meter monitoring using DLMS/COSEM, G3-PLC, radio and optical UART.</li><li>I build Python tools for automated testing and real-time monitoring on the production line.</li></ul>",
+        "startDate": "Sep 2026",
+        "endDate": "Present",
+        "place": "SIAME · Smart Metering R&D"
+      },
+      "siame_final": {
+        "title": "Final-Year Engineering Internship - SIAME, Smart Meter R&D",
+        "html": "<p>Embedded firmware and production validation for an STM32-based smart electricity meter.</p><ul><li>Built modular manufacturing firmware: BSP, command parser and factory FAB logic.</li><li>Implemented optical test-station commands, peripheral auto-tests, calibration and final serialization.</li><li>Validated Flash records with CRC32 and debugged UART/optical communication on real hardware.</li></ul>",
+        "startDate": "Feb 2026",
+        "endDate": "Jun 2026",
+        "place": "SIAME - Smart Meter R&D"
+      },
+      "YUCCAINFO": {
+        "title": "Embedded Systems Internship - YUCCAINFO",
+        "html": "<p>IoT automation and monitoring system for an egg incubator.</p><ul><li>Automated ESP32-based sensing and actuator control.</li><li>Built real-time desktop and web supervision for clearer operator visibility.</li></ul>",
+        "startDate": "Jun 2025",
+        "endDate": "Aug 2025",
+        "place": "YUCCAINFO"
+      },
+      "siame": {
+        "title": "Embedded Systems Internship - SIAME",
+        "html": "<p>STM32 smart meter functions for energy measurement and connected-load management.</p><ul><li>Developed and tested energy measurement, relay control and load-management functions.</li><li>Validated microcontroller behavior through real-time acquisition on industrial hardware.</li></ul>",
+        "startDate": "Jun 2024",
+        "endDate": "Jul 2024",
+        "place": "SIAME"
+      }
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "body": "Embedded software, platforms, protocols, tools, and production validation.",
+    "sections": {
+      "embeddedSystems": "Embedded platforms",
+      "communicationProtocols": "Communication protocols",
+      "softwareTools": "Software and toolchains",
+      "iotExpertise": "Domains and validation"
+    },
+    "sectionDescriptions": {
+      "embedded-systems": "STM32, ESP32/ESP8266, Raspberry Pi, PIC, Arduino, and FPGA basics used across prototypes and validation work.",
+      "communication-protocols": "Serial, industrial, and network communication used in smart metering, test stations, and IoT dashboards.",
+      "software-tools": "Firmware IDEs, serial debug tools, scripting, simulation, and dashboard technologies used in internships and projects.",
+      "iot-expertise": "Smart metering, production tests, real-time monitoring, sensor acquisition, actuator control, and system integration."
+    },
+    "items": {
+      "stm32": {
+        "title": "STM32",
+        "shortHtml": "Main MCU platform for smart-meter firmware and validation.",
+        "longHtml": "BSP/peripheral drivers, GPIO/ADC/PWM, interrupts, timers, Flash memory, CRC checks, relay control, metrology validation and hardware debugging."
+      },
+      "esp32": {
+        "title": "ESP32 / ESP8266 / NodeMCU",
+        "shortHtml": "Connected-device platforms for IoT automation and dashboards.",
+        "longHtml": "Wi-Fi connectivity, sensor acquisition, actuator control, HTTP/JSON flows, MQTT communication, web interfaces and NodeMCU monitoring projects."
+      },
+      "raspberryPi": {
+        "title": "Raspberry Pi",
+        "shortHtml": "Embedded Linux gateway for industrial monitoring.",
+        "longHtml": "Used as a local gateway for sensor data transmitted from ESP8266/NodeMCU, hosting monitoring logic and dashboard services."
+      },
+      "pic": {
+        "title": "PIC",
+        "shortHtml": "Microcontroller fundamentals for embedded control.",
+        "longHtml": "Peripheral configuration, timing, and efficient embedded C on constrained devices."
+      },
+      "fpga": {
+        "title": "FPGA basics",
+        "shortHtml": "Digital design foundation.",
+        "longHtml": "Basic digital design, synthesis awareness, and interface-thinking for embedded electronics."
+      },
+      "arduino": {
+        "title": "Arduino",
+        "shortHtml": "Rapid prototyping on development boards.",
+        "longHtml": "Quick validation with sensors, actuators, libraries, serial monitor workflows and control prototypes."
+      },
+      "uart": {
+        "title": "UART",
+        "shortHtml": "Serial communication and debugging.",
+        "longHtml": "Command interfaces, UART reception timing, serial diagnostics, buffers, framing and optical communication debugging."
+      },
+      "rs232rs485": {
+        "title": "RS232 / RS485",
+        "shortHtml": "Industrial serial communication interfaces.",
+        "longHtml": "Industrial communication basics for wired device links, test stations and production-oriented embedded systems."
+      },
+      "spi": {
+        "title": "SPI",
+        "shortHtml": "High-speed synchronous serial bus.",
+        "longHtml": "Peripheral communication concepts, master/slave transfers and driver-level integration."
+      },
+      "can": {
+        "title": "CAN fundamentals",
+        "shortHtml": "Reliable bus for embedded and industrial systems.",
+        "longHtml": "Message IDs, filtering, timing awareness and robust distributed-device communication concepts."
+      },
+      "i2c": {
+        "title": "I2C",
+        "shortHtml": "Two-wire bus for sensors and peripherals.",
+        "longHtml": "Addressing, clock behavior, sensor integration and driver stability."
+      },
+      "modbus": {
+        "title": "Modbus basics",
+        "shortHtml": "Industrial communication protocol.",
+        "longHtml": "Register mapping and RTU/TCP concepts for industrial device integration."
+      },
+      "tcpip": {
+        "title": "TCP/IP",
+        "shortHtml": "Network stack for connected systems.",
+        "longHtml": "Sockets, addressing, HTTP/MQTT flows and reliability on connected embedded devices."
+      },
+      "mqtt": {
+        "title": "MQTT",
+        "shortHtml": "Lightweight telemetry messaging.",
+        "longHtml": "Topic design, telemetry publishing, monitoring systems and real-time IoT communication."
+      },
+      "httpWifi": {
+        "title": "HTTP / JSON",
+        "shortHtml": "Web communication for IoT devices.",
+        "longHtml": "Device dashboards, JSON payloads, web interfaces and monitoring endpoints."
+      },
+      "c": {
+        "title": "C/C++",
+        "shortHtml": "Embedded firmware programming.",
+        "longHtml": "Firmware architecture, BSP/peripheral drivers, interrupts, memory awareness, registers and production-oriented embedded code."
+      },
+      "python": {
+        "title": "Python",
+        "shortHtml": "Automation, data handling and dashboards.",
+        "longHtml": "Telemetry visualization, serial tooling, data logging, validation scripts and Python dashboard interfaces."
+      },
+      "flaskSqlite": {
+        "title": "Flask / SQLite / Chart.js",
+        "shortHtml": "Dashboard stack for industrial monitoring.",
+        "longHtml": "Flask services, SQLite storage and Chart.js visualization for machine monitoring and real-time data dashboards."
+      },
+      "matlab": {
+        "title": "MATLAB / Simulink",
+        "shortHtml": "Modeling, analysis and control.",
+        "longHtml": "Control analysis, signal processing, system modeling, monitoring and MATLAB-based industrial furnace analysis."
+      },
+      "docklight": {
+        "title": "Docklight",
+        "shortHtml": "Serial communication testing tool.",
+        "longHtml": "Used for serial protocol setup, optical communication debugging, test commands and production-relevant diagnostics."
+      },
+      "arduino-ide": {
+        "title": "Arduino IDE",
+        "shortHtml": "Rapid prototyping environment.",
+        "longHtml": "Boards manager, libraries, serial monitor and quick hardware validation."
+      },
+      "stm32cubemx": {
+        "title": "STM32CubeMX",
+        "shortHtml": "Peripheral configuration and code generation.",
+        "longHtml": "Clock trees, pin mapping, peripheral setup and HAL project scaffolding."
+      },
+      "stm32cubeide": {
+        "title": "STM32CubeIDE / Programmer",
+        "shortHtml": "STM32 development, flashing and debugging.",
+        "longHtml": "Builds, debug, flash, STM32CubeProgrammer workflow, project configuration and embedded integration."
+      },
+      "ise": {
+        "title": "Xilinx ISE",
+        "shortHtml": "FPGA development suite.",
+        "longHtml": "Synthesis, implementation, timing awareness and digital logic workflows."
+      },
+      "sensorData": {
+        "title": "Real-time sensor acquisition",
+        "shortHtml": "Temperature, vibration, current, CO2, humidity, pressure and GPS data.",
+        "longHtml": "Sensor sampling, calibration, acquisition timing, timestamping and reliable data paths for monitoring systems."
+      },
+      "wirelessComm": {
+        "title": "Wireless communication",
+        "shortHtml": "Wi-Fi, RF/W-MBus and connected-device links.",
+        "longHtml": "Wireless monitoring, RF/W-MBus validation, reconnection thinking and remote data visibility."
+      },
+      "dashboard": {
+        "title": "Real-time dashboards",
+        "shortHtml": "Operator visibility for machines and devices.",
+        "longHtml": "Telemetry views, alerts, charts, device state, Chart.js dashboards and monitoring interfaces."
+      },
+      "systemIntegration": {
+        "title": "Hardware/software integration",
+        "shortHtml": "Firmware, hardware, gateways and dashboards working together.",
+        "longHtml": "Integration across MCUs, gateways, sensors, actuators, web dashboards and industrial validation workflows."
+      },
+      "productionValidation": {
+        "title": "Production validation",
+        "shortHtml": "Factory tests, diagnostics and programming checks.",
+        "longHtml": "LCD/backlight, LED, relay, button, tamper, CPL auto-tests, OK/error diagnostics, final configuration and serialization."
+      },
+      "smartMetering": {
+        "title": "Smart metering",
+        "shortHtml": "STM32 electricity meter firmware and validation.",
+        "longHtml": "STPM33 metrology, HSE/RTC timing, relay control, connected-load management, Flash records and CRC32 validation."
+      }
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "body": "Academic projects.",
+    "items": {
+      "industrial_iot": {
+        "title": "Industrial IoT Monitoring System",
+        "flow": ["Sensors", "ESP8266", "Raspberry Pi", "Flask dashboard"],
+        "chips": ["ESP8266", "Raspberry Pi", "Flask", "SQLite"],
+        "shortHtml": "<p>I connected sensors to a Raspberry Pi so operators could compare machine temperature, vibration and current on one local dashboard.</p>",
+        "longHtml": "<h3>Problem</h3><p>Industrial machine state needed to be visible from temperature, vibration and current signals instead of relying only on manual hardware checks.</p><h3>My role</h3><ul><li>Designed the sensor-to-dashboard data path from ESP8266/NodeMCU devices to a Raspberry Pi gateway.</li><li>Structured local storage and display logic for clearer inspection during tests.</li><li>Built the web monitoring layer with Flask, SQLite and Chart.js.</li></ul><h3>Stack</h3><p>ESP8266/NodeMCU, Raspberry Pi Embedded Linux, Flask, SQLite and Chart.js.</p><h3>Result</h3><p>A local industrial monitoring dashboard that made machine-state data easier to read and compare during validation work.</p>",
+        "imageAlt": "A Raspberry Pi board on a workbench"
+      },
+      "drone_dashboard": {
+        "title": "Real-Time Drone Monitoring Dashboard",
+        "flow": ["Sensors + GPS", "STM32 / ESP32", "Telemetry", "Python interface"],
+        "chips": ["STM32", "ESP32", "Python", "GPS"],
+        "shortHtml": "<p>I built a Python interface to track GPS position, CO₂, temperature, humidity and pressure in real time during flight.</p>",
+        "longHtml": "<h3>Problem</h3><p>Drone telemetry and environmental measurements needed a readable real-time interface for CO2, temperature, humidity, pressure and GPS values.</p><h3>My role</h3><ul><li>Combined STM32/ESP32 acquisition with a Python visualization interface.</li><li>Organized telemetry values so environmental and positioning data could be scanned quickly.</li><li>Focused the dashboard around real-time monitoring rather than static logs.</li></ul><h3>Stack</h3><p>STM32, ESP32, sensor acquisition, GPS data handling and Python interface work.</p><h3>Result</h3><p>A monitoring dashboard concept that connected embedded data collection with a practical operator-facing view.</p>",
+        "imageAlt": "A DJI Mavic Pro drone in flight"
+      },
+      "furnace_control": {
+        "title": "Industrial Furnace Control System",
+        "flow": ["Sensors", "ESP32", "MQTT", "Actuators + MATLAB"],
+        "chips": ["ESP32", "MQTT", "MATLAB"],
+        "shortHtml": "<p>I programmed an ESP32 to control the furnace actuators and send sensor readings over MQTT for analysis in MATLAB.</p>",
+        "longHtml": "<h3>Problem</h3><p>Industrial furnace control needed embedded sensing, actuator control and a supervision path that could support analysis.</p><h3>My role</h3><ul><li>Implemented ESP32-based sensor monitoring and actuator-control logic.</li><li>Used MQTT to move process data into a real-time communication flow.</li><li>Connected embedded control outputs with MATLAB-based analysis and supervision.</li></ul><h3>Stack</h3><p>ESP32, MQTT, embedded control, sensor monitoring, actuator control and MATLAB analysis.</p><h3>Result</h3><p>A compact control prototype showing the link between field hardware, communication and engineering analysis.</p>",
+        "imageAlt": "Operating furnace in a metal foundry"
+      },
+      "weather_station": {
+        "title": "Connected Weather Station",
+        "flow": ["Sensors", "NodeMCU", "Wi-Fi", "Web interface"],
+        "chips": ["NodeMCU", "HTTP", "Wi-Fi"],
+        "shortHtml": "<p>The station sends environmental readings from a NodeMCU board to a web interface I designed for live monitoring.</p>",
+        "longHtml": "<h3>Goal</h3><p>Check local weather conditions remotely without connecting a computer to the station.</p><h3>My role</h3><ul><li>I programmed a NodeMCU board to read the sensors and transmit measurements over Wi-Fi.</li><li>I built a web interface to display the live readings.</li></ul><h3>Result</h3><p>Users can follow current conditions from a browser.</p>",
+        "imageAlt": "Weather station on a mountain ridge near Innsbruck"
+      },
+      "robot": {
+        "title": "All-Terrain Robot",
+        "flow": ["Sensing", "ESP32", "Navigation", "Motors"],
+        "chips": ["ESP32", "Stepper motors", "Navigation"],
+        "shortHtml": "<p>The rover detects obstacles in its path. An ESP32 adjusts the stepper motor commands to steer around them.</p>",
+        "longHtml": "<h3>Goal</h3><p>Build a mobile robot that responds to obstacles without manual steering.</p><h3>My role</h3><ul><li>I designed the platform around an ESP32 and programmed the stepper motor controls.</li><li>I connected sensor readings to the navigation logic so the robot can change direction when it detects an obstacle.</li></ul><h3>Result</h3><p>The prototype combines obstacle detection with autonomous motion control.</p>",
+        "imageAlt": "Small wheeled robot with a front-facing ultrasonic sensor"
+      }
+    }
+  },
+  "education": {
+    "title": "Education",
+    "items": {
+      "eniso": {
+        "title": "National Engineering Degree in Industrial Electronics Engineering",
+        "html": "<p>Specialization: Embedded Systems and IoT. Final-year project defended with High Honors.</p>",
+        "place": "ENISo, National Engineering School of Sousse",
+        "startDate": "2023",
+        "endDate": "2026"
+      },
+      "ipein": {
+        "title": "Preparatory Classes in Physics and Chemistry",
+        "html": "",
+        "place": "IPEI Nabeul",
+        "startDate": "2021",
+        "endDate": "2023"
+      }
+    }
+  },
+  "skill_tags": {
+    "iot_communication": "IoT communication",
+    "embedded_firmware": "Embedded firmware",
+    "real_time_data": "Real-time data",
+    "agile": "Agile/Scrum",
+    "teamwork": "Teamwork",
+    "problem_solving": "Problem solving",
+    "event_management": "Event management",
+    "leadership": "Leadership",
+    "communication": "Communication",
+    "team_coordination": "Team coordination",
+    "project_management": "Project management",
+    "embedded_systems": "Embedded systems",
+    "stm32": "STM32",
+    "c_programming": "C/C++",
+    "microcontroller_debugging": "MCU debugging",
+    "real_time_processing": "Real-time processing",
+    "hardware_software_integration": "Hardware/software integration",
+    "smart_metering": "Smart metering",
+    "production_validation": "Production validation",
+    "factory_tests": "Factory tests",
+    "flash_crc": "Flash + CRC32",
+    "dlms": "DLMS/COSEM",
+    "g3plc": "G3-PLC",
+    "python": "Python"
+  }
+}

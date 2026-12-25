@@ -1,0 +1,336 @@
+@page {
+  size: A4;
+  margin: 13mm;
+}
+
+@media print {
+  :root,
+  :root[data-theme='dark'] {
+    --page-bg: white;
+    --surface: white;
+    --surface-soft: white;
+    --surface-2: white;
+    --ink: #151918;
+    --muted: #303936;
+    --accent: #164f8c;
+    --signal: #164f8c;
+    --copper: #773420;
+    --line: #c7cbc9;
+    --line-strong: #b5bab7;
+    --shadow: none;
+  }
+  html {
+    scroll-padding: 0;
+    background: white !important;
+    color-scheme: light !important;
+  }
+  body,
+  .portfolio-shell {
+    min-width: 0;
+    background: white !important;
+    color: #151918;
+  }
+  body {
+    overflow: visible !important;
+    font-size: 11px;
+  }
+  #root {
+    background: white !important;
+  }
+  .portfolio-shell {
+    padding-top: 0;
+    overflow: visible;
+  }
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .project-toolbar,
+  .project-search,
+  .active-skill-filter,
+  .project-empty,
+  .email-composer,
+  .contact-download,
+  .skill-button span,
+  .skills-band .section-copy,
+  .print-action,
+  .contact-actions,
+  .mini-action,
+  .chakra-portal,
+  .hero-copy .primary-action,
+  .hero-copy .secondary-action,
+  .project-card .text-action,
+  .linkedin-post-link {
+    display: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    animation: none !important;
+  }
+  .hero-section::before,
+  .lab-panel::before,
+  .lab-panel::after,
+  .project-card::after,
+  .profile-console::after,
+  .milestone-proof-signal {
+    display: none;
+  }
+  .content-band,
+  .contact-section,
+  .hero-container {
+    padding: 18px 0;
+    background: white !important;
+  }
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) 150px;
+    gap: 24px;
+  }
+  .hero-title {
+    font-size: 28px !important;
+    max-width: none;
+  }
+  .hero-lede,
+  .section-copy,
+  .rich-text {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+  .hero-copy {
+    gap: 14px !important;
+  }
+  .hero-copy::before {
+    content: 'Yosr Maagli';
+    font-size: 19px;
+    font-weight: 800;
+  }
+  .hero-meta {
+    display: none;
+  }
+  .project-card .project-image img {
+    height: 105px;
+  }
+  .project-card .project-heading h3 {
+    font-size: 12px;
+  }
+  .projects-head {
+    display: block;
+    margin: 0;
+  }
+  .tag {
+    font-size: 9px;
+  }
+  .tag {
+    min-height: 20px;
+    padding: 3px 6px;
+  }
+  .skill-button {
+    min-height: 20px;
+    padding: 3px 6px !important;
+    font-size: 9px !important;
+  }
+  .section-heading {
+    margin-bottom: 14px;
+  }
+  .section-title {
+    font-size: 22px !important;
+  }
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  .experience-card,
+  .project-card,
+  .skill-card,
+  .education-card,
+  .leadership-card,
+  .milestone-proof-card,
+  .profile-module,
+  .contact-card {
+    break-inside: avoid;
+  }
+  .experience-card {
+    padding: 14px;
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .experience-heading {
+    display: flex !important;
+  }
+  .experience-logo {
+    width: 42px;
+    height: 42px;
+  }
+  .experience-heading p,
+  .experience-date {
+    font-size: 11px;
+  }
+  .experience-heading {
+    gap: 14px;
+  }
+  .experience-date {
+    min-width: 100px;
+  }
+  .experience-card > .chakra-stack {
+    gap: 10px;
+  }
+  .experience-card h3,
+  .education-card h3,
+  .project-card h3,
+  .skill-card h3 {
+    font-size: 12px;
+  }
+  .skill-card {
+    min-height: 0;
+    padding: 14px;
+  }
+  .skill-card .chakra-wrap {
+    margin-top: 12px;
+  }
+  #skills .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .leadership-card {
+    padding: 14px;
+    min-height: 0;
+  }
+  .leadership-card-head {
+    margin-bottom: 12px;
+  }
+  .leadership-icon {
+    display: none;
+  }
+  .leadership-card h3 {
+    font-size: 12px;
+  }
+  .leadership-org {
+    font-size: 10px;
+  }
+  .leadership-card > p:not(.leadership-org) {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+  .project-card[hidden],
+  .project-card:not([hidden]) {
+    display: block !important;
+  }
+  .hero-actions,
+  .project-card .project-image figcaption {
+    display: none !important;
+  }
+  .project-card .project-image img {
+    object-fit: contain;
+  }
+  .project-card .project-image::after {
+    content: attr(data-print-credit);
+    color: #303936;
+    display: block;
+    text-align: center;
+    font-size: 9px;
+  }
+  .project-body {
+    padding: 16px;
+    min-height: 0;
+  }
+  #project-results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-flow {
+    gap: 4px;
+  }
+  .project-flow li > span:first-child {
+    font-size: 8px;
+    padding: 4px;
+  }
+  .education-list {
+    grid-template-columns: 1fr 1fr;
+  }
+  .education-card {
+    grid-template-columns: 45px minmax(0, 1fr);
+    padding: 14px;
+    min-height: 0;
+  }
+  .education-card img {
+    width: 45px;
+    height: 45px;
+  }
+  .education-card p {
+    font-size: 11px;
+  }
+  .linkedin-grid {
+    grid-template-columns: 1fr 1.5fr;
+  }
+  .milestone-proof-card {
+    padding: 20px;
+    min-height: 0;
+    background: white;
+  }
+  .milestone-proof-card h3 {
+    font-size: 16px;
+  }
+  .milestone-proof-copy {
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 14px;
+  }
+  .milestone-facts {
+    gap: 5px;
+  }
+  .milestone-fact {
+    padding: 8px 5px;
+    min-height: 0;
+  }
+  .milestone-fact span {
+    font-size: 8px;
+  }
+  .milestone-fact strong {
+    font-size: 10px;
+    overflow-wrap: normal;
+  }
+  .profile-console-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .profile-module {
+    padding: 14px;
+  }
+  .profile-card h3 {
+    font-size: 14px;
+  }
+  .profile-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .profile-card-head {
+    margin-bottom: 12px;
+  }
+  .language-level {
+    padding: 8px;
+    gap: 8px;
+  }
+  .language-level strong {
+    font-size: 11px;
+  }
+  .language-level span {
+    font-size: 9px;
+  }
+  .strength-item {
+    min-height: 0;
+    padding: 8px;
+  }
+  .strength-item p {
+    font-size: 11px;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .contact-card {
+    padding: 14px;
+  }
+  .contact-card a,
+  .contact-card p {
+    font-size: 11px;
+  }
+}

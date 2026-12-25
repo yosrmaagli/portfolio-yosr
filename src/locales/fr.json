@@ -1,0 +1,606 @@
+{
+  "meta": {
+    "title": "Yosr Maagli | Ingénieure systèmes embarqués",
+    "description": "Portfolio systèmes embarqués de Yosr Maagli : firmware STM32/ESP32, smart metering, IoT industriel, validation production et dashboards."
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "Projets",
+        "href": "#projects"
+      },
+      {
+        "label": "Expérience",
+        "href": "#experience"
+      },
+      {
+        "label": "Compétences",
+        "href": "#skills"
+      },
+      {
+        "label": "Formation",
+        "href": "#education"
+      },
+      {
+        "label": "Diplôme",
+        "href": "#milestone"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "label": "Navigation principale",
+    "footer": "Navigation de pied de page",
+    "allItems": [
+      {
+        "label": "Accueil",
+        "href": "#home"
+      },
+      {
+        "label": "Projets",
+        "href": "#projects"
+      },
+      {
+        "label": "Expérience",
+        "href": "#experience"
+      },
+      {
+        "label": "Compétences",
+        "href": "#skills"
+      },
+      {
+        "label": "Formation",
+        "href": "#education"
+      },
+      {
+        "label": "Leadership & activités",
+        "href": "#leadership"
+      },
+      {
+        "label": "Diplôme",
+        "href": "#milestone"
+      },
+      {
+        "label": "Langues & atouts",
+        "href": "#profile"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "sidebar": {
+    "skills": "Compétences",
+    "projects": "Projets",
+    "experiences": "Expérience",
+    "contact": "Contact",
+    "education": "Formation",
+    "leadership": "Leadership",
+    "milestone": "Diplôme",
+    "profile": "Atouts"
+  },
+  "subtitle": {
+    "role": "Ingénieure systèmes embarqués"
+  },
+  "actions": {
+    "contact": "Me contacter",
+    "viewProjects": "Voir les projets",
+    "readCaseStudy": "Voir le projet",
+    "close": "Fermer",
+    "toggleTheme": "Changer le thème",
+    "openMenu": "Ouvrir le menu",
+    "copyEmail": "Copier l'email",
+    "skipToContent": "Aller au contenu principal",
+    "language": "Langue",
+    "home": "Yosr Maagli — accueil",
+    "closeMenu": "Fermer le menu",
+    "print": "Imprimer le portfolio",
+    "backToTop": "Retour en haut",
+    "downloadCV": "Télécharger mon CV"
+  },
+  "hero": {
+    "title": "Ingénieure en",
+    "specialty": "systèmes embarqués",
+    "lede": "Chez SIAME, je développe en C/C++ le firmware de compteurs électriques intelligents sur STM32. Je crée aussi des outils Python pour automatiser les tests en production.",
+    "status": "R&D chez SIAME",
+    "location": "Grombalia, Tunisie"
+  },
+  "proof": {
+    "aria": "Points forts techniques",
+    "cards": [
+      {
+        "label": "Validation production",
+        "text": "Firmware de fabrication, commandes de station optique, diagnostics, sérialisation, enregistrements Flash et contrôles CRC32 pour validation smart meter STM32."
+      },
+      {
+        "label": "Smart metering",
+        "text": "Travail STM32 couvrant métrologie, relais, timing HSE/RTC, validation STPM33, RF/W-MBus et débogage sur matériel industriel."
+      },
+      {
+        "label": "Stack IoT industriel",
+        "text": "Projets capteurs avec ESP8266/NodeMCU, Raspberry Pi Embedded Linux, Flask, SQLite, Chart.js, MQTT et dashboards temps réel."
+      },
+      {
+        "label": "Leadership et équipe",
+        "text": "Coordinatrice SKY HACK V1.0, Event Manager Aerotronix ENISo et membre organisatrice du Forum ENISo-Entreprise."
+      }
+    ]
+  },
+  "experienceSection": {
+    "eyebrow": "Expérience",
+    "title": "Expérience professionnelle",
+    "body": "Du premier prototype aux tests en production, je travaille sur les systèmes embarqués et la communication entre les appareils."
+  },
+  "projectSection": {
+    "eyebrow": "Projet académique",
+    "title": "Projets",
+    "body": "Cinq projets de mesure, de supervision et de commande, du capteur au tableau de bord.",
+    "flowAria": "Flux système pour {{project}}",
+    "filterLabel": "Filtrer les projets",
+    "filters": {
+      "all": "Tous les projets",
+      "monitoring": "Supervision",
+      "control": "Contrôle"
+    },
+    "count_one": "{{count}} projet",
+    "count_other": "{{count}} projets",
+    "copyLink": "Copier le lien",
+    "linkCopied": "Lien du projet copié",
+    "copyError": "Copiez le lien du projet depuis la barre d’adresse.",
+    "discuss": "Parlons de ce projet",
+    "emailSubject": "À propos du projet : {{project}}",
+    "loading": "Chargement du projet…",
+    "searchLabel": "Rechercher un projet",
+    "searchPlaceholder": "Rechercher un projet",
+    "clearSearch": "Effacer la recherche",
+    "skillFilter": "Avec {{skill}}",
+    "removeSkill": "Retirer la compétence",
+    "noResultsTitle": "Aucun projet correspondant.",
+    "noResultsBody": "Essayez une autre technologie ou réinitialisez les filtres pour voir tous les projets.",
+    "resetFilters": "Réinitialiser les filtres",
+    "share": "Partager",
+    "loadErrorBody": "La vue complète n’a pas pu se charger. Les notes du projet restent disponibles ci-dessous.",
+    "illustration": "Photo d’illustration",
+    "photoCredit": "Photo d’illustration de matériel similaire"
+  },
+  "skillsSection": {
+    "eyebrow": "Compétences techniques",
+    "title": "Compétences techniques",
+    "body": "Plateformes, protocoles, outils et domaines utilisés en smart metering, tests production, acquisition capteurs et projets de monitoring.",
+    "exploreHint": "Sélectionnez une compétence pour voir où je l’ai utilisée.",
+    "relatedProjects": "Projets associés",
+    "experienceHint": "Consultez mon expérience professionnelle pour en savoir plus sur cette compétence.",
+    "showProjects": "Voir les projets associés",
+    "showExperience": "Voir mon expérience"
+  },
+  "educationSection": {
+    "eyebrow": "Formation",
+    "title": "Formation",
+    "body": "Diplôme national d'ingénieure à l'ENISo, avec classes préparatoires en physique-chimie et projet de fin d'études soutenu avec mention Très Bien."
+  },
+  "leadershipSection": {
+    "eyebrow": "Leadership & activités",
+    "title": "Leadership & activités",
+    "body": "Activités étudiantes : coordination SKY HACK V1.0, event management Aerotronix ENISo, organisation du Forum ENISo-Entreprise et communication multilingue.",
+    "items": [
+      {
+        "role": "Coordinatrice",
+        "org": "SKY HACK V1.0",
+        "text": "Coordination de l'organisation hackathon en parallèle des projets d'ingénierie et activités d'équipe."
+      },
+      {
+        "role": "Responsable événementiel",
+        "org": "Aerotronix ENISo",
+        "text": "Gestion d'événements en club d'ingénierie et coordination d'équipe au sein de l'activité étudiante ENISo."
+      },
+      {
+        "role": "Membre organisatrice",
+        "org": "Forum ENISo-Entreprise",
+        "text": "Participation à l'organisation d'un forum ENISo reliant élèves ingénieurs et entreprises."
+      }
+    ],
+    "languagesLabel": "Langues",
+    "softSkillsLabel": "Qualités professionnelles"
+  },
+  "milestoneSection": {
+    "eyebrow": "Diplôme",
+    "title": "Diplôme",
+    "body": "J'ai obtenu mon diplôme à l'ENISo après avoir soutenu mon projet de fin d'études avec mention Très Bien.",
+    "facts": [
+      {
+        "label": "Année",
+        "value": "2026"
+      },
+      {
+        "label": "École",
+        "value": "ENISo"
+      },
+      {
+        "label": "Mention",
+        "value": "Très Bien"
+      }
+    ],
+    "proofKicker": "Projet de fin d’études • SIAME",
+    "proofTitle": "Firmware de validation production pour compteur intelligent",
+    "proofBody": "Conception et développement d’une couche de fabrication STM32 pour les commandes usine sécurisées, auto-tests matériels, calibration, sérialisation, enregistrements Flash et contrôles d’intégrité CRC32.",
+    "proofTags": ["Firmware STM32", "Smart metering", "Validation production"],
+    "action": "Voir la publication"
+  },
+  "profileSection": {
+    "eyebrow": "Langues & qualités",
+    "title": "Langues & qualités",
+    "body": "Communication multilingue et habitudes de travail fiables pour équipes d'ingénierie.",
+    "languagesTitle": "Langues",
+    "strengthsTitle": "Qualités professionnelles",
+    "languages": [
+      {
+        "code": "AR",
+        "name": "Arabe",
+        "level": "Natif",
+        "scale": "4/4"
+      },
+      {
+        "code": "FR",
+        "name": "Français",
+        "level": "Intermédiaire",
+        "scale": "3/4"
+      },
+      {
+        "code": "EN",
+        "name": "Anglais",
+        "level": "Intermédiaire",
+        "scale": "3/4"
+      },
+      {
+        "code": "ES",
+        "name": "Espagnol",
+        "level": "Débutant",
+        "scale": "1/4"
+      }
+    ],
+    "softSkills": [
+      "Résolution de problèmes",
+      "Travail d'équipe",
+      "Adaptabilité",
+      "Leadership",
+      "Créativité",
+      "Curiosité technique",
+      "Gestion du temps"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Parlons de votre projet",
+    "body": "Vous cherchez une ingénieure pour développer un firmware, connecter des capteurs ou tester une carte électronique ? Écrivez-moi pour en discuter.",
+    "location": "Grombalia, Nabeul, Tunisie",
+    "copySuccess": "Email copié",
+    "copyError": "Sélectionnez l’adresse email pour la copier, ou cliquez dessus pour écrire un message.",
+    "languages": [
+      "Arabe natif",
+      "Français intermédiaire",
+      "Anglais intermédiaire",
+      "Espagnol débutant"
+    ],
+    "downloadCard": "Enregistrer le contact",
+    "draft": {
+      "title": "Préparer un e-mail",
+      "hint": "Rédigez un brouillon ici, puis ouvrez-le dans votre messagerie. Ce site n’envoie et n’enregistre rien.",
+      "name": "Votre nom (facultatif)",
+      "topic": "De quoi souhaitez-vous discuter ?",
+      "message": "Votre message",
+      "messageHint": "1 200 caractères maximum. Le brouillon reste modifiable dans votre messagerie.",
+      "required": "Veuillez saisir un message.",
+      "prepare": "Prévisualiser l’e-mail",
+      "ready": "Votre brouillon est prêt.",
+      "openEmail": "Ouvrir la messagerie",
+      "copy": "Copier le brouillon",
+      "copied": "Brouillon copié",
+      "copyError": "Sélectionnez le texte du brouillon ci-dessus pour le copier.",
+      "greeting": "Bonjour Yosr,",
+      "topics": {
+        "opportunity": "Une offre d’emploi",
+        "project": "Un projet ou une collaboration",
+        "other": "Un autre sujet"
+      },
+      "subjects": {
+        "opportunity": "Opportunité professionnelle — Yosr Maagli",
+        "project": "Échange sur un projet — Yosr Maagli",
+        "other": "Bonjour Yosr — contact via le portfolio"
+      }
+    }
+  },
+  "experiences": {
+    "title": "Expérience",
+    "items": {
+      "siame_engineer": {
+        "title": "Ingénieure en développement logiciel",
+        "html": "<p>Je développe et valide le firmware en C/C++ de compteurs électriques intelligents sur STM32.</p><ul><li>J’intègre le logiciel sur les cartes et je diagnostique les défauts de communication sur le matériel.</li><li>Je travaille sur la connexion des compteurs au réseau et leur suivi avec DLMS/COSEM, G3-PLC, les liaisons radio et l’UART optique.</li><li>Je développe des outils Python pour automatiser les tests et suivre les compteurs en temps réel en production.</li></ul>",
+        "startDate": "Sept. 2026",
+        "endDate": "Aujourd’hui",
+        "place": "SIAME · R&D, comptage intelligent"
+      },
+      "siame_final": {
+        "title": "Stage de fin d’études en R&D",
+        "html": "<p>J’ai développé le firmware de test et d’étalonnage d’un compteur électrique intelligent sur STM32.</p><ul><li>Développement de la couche de support matériel (BSP) et de l’interpréteur des commandes de fabrication.</li><li>Gestion des commandes de la station optique, des autotests, de l’étalonnage et de la sérialisation.</li><li>Vérification des enregistrements en mémoire Flash par CRC32 et débogage des liaisons UART et optique sur le compteur.</li></ul>",
+        "startDate": "Fév. 2026",
+        "endDate": "Juin 2026",
+        "place": "SIAME · Compteurs intelligents"
+      },
+      "YUCCAINFO": {
+        "title": "Stage en systèmes embarqués",
+        "html": "<p>J’ai automatisé une couveuse avec une carte ESP32.</p><ul><li>Lecture des capteurs et commande des actionneurs.</li><li>Suivi des mesures en temps réel depuis une application de bureau et une interface web.</li></ul>",
+        "startDate": "Juin 2025",
+        "endDate": "Août 2025",
+        "place": "YUCCAINFO"
+      },
+      "siame": {
+        "title": "Stage en systèmes embarqués",
+        "html": "<p>J’ai travaillé sur la mesure d’énergie et le pilotage de charges pour un compteur intelligent.</p><ul><li>Développement et test des fonctions de mesure et de commande des relais sur STM32.</li><li>Validation du comportement du microcontrôleur à partir de données acquises en temps réel sur le matériel industriel.</li></ul>",
+        "startDate": "Juin 2024",
+        "endDate": "Juil. 2024",
+        "place": "SIAME"
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences",
+    "body": "Logiciel embarqué, plateformes, protocoles, outils et validation production.",
+    "sections": {
+      "embeddedSystems": "Plateformes embarquées",
+      "communicationProtocols": "Protocoles de communication",
+      "softwareTools": "Logiciels et toolchains",
+      "iotExpertise": "Domaines et validation"
+    },
+    "sectionDescriptions": {
+      "embedded-systems": "STM32, ESP32/ESP8266, Raspberry Pi, PIC, Arduino et bases FPGA utilisés dans les prototypes et la validation.",
+      "communication-protocols": "Communication série, industrielle et réseau utilisée dans les compteurs intelligents, stations de test et dashboards IoT.",
+      "software-tools": "IDEs firmware, outils de debug série, scripting, simulation et technologies dashboard utilisés en stages et projets.",
+      "iot-expertise": "Smart metering, tests production, monitoring temps réel, acquisition capteurs, contrôle actionneurs et intégration système."
+    },
+    "items": {
+      "stm32": {
+        "title": "STM32",
+        "shortHtml": "Plateforme MCU principale pour firmware smart meter et validation.",
+        "longHtml": "BSP/drivers périphériques, GPIO/ADC/PWM, interruptions, timers, mémoire Flash, contrôles CRC, contrôle relais, validation métrologie et debug matériel."
+      },
+      "esp32": {
+        "title": "ESP32 / ESP8266 / NodeMCU",
+        "shortHtml": "Plateformes connectées pour automatisation IoT et dashboards.",
+        "longHtml": "Connectivité Wi-Fi, acquisition capteurs, contrôle actionneurs, flux HTTP/JSON, communication MQTT, interfaces web et projets NodeMCU."
+      },
+      "raspberryPi": {
+        "title": "Raspberry Pi",
+        "shortHtml": "Gateway Embedded Linux pour monitoring industriel.",
+        "longHtml": "Utilisé comme passerelle locale pour données capteurs transmises par ESP8266/NodeMCU, avec services de monitoring et dashboards."
+      },
+      "pic": {
+        "title": "PIC",
+        "shortHtml": "Bases microcontrôleur pour contrôle embarqué.",
+        "longHtml": "Configuration périphériques, timing et C embarqué efficace sur appareils contraints."
+      },
+      "fpga": {
+        "title": "Bases FPGA",
+        "shortHtml": "Fondation en conception numérique.",
+        "longHtml": "Bases de logique numérique, synthèse et réflexion interface pour électronique embarquée."
+      },
+      "arduino": {
+        "title": "Arduino",
+        "shortHtml": "Prototypage rapide sur cartes de développement.",
+        "longHtml": "Validation rapide avec capteurs, actionneurs, bibliothèques, moniteur série et prototypes de contrôle."
+      },
+      "uart": {
+        "title": "UART",
+        "shortHtml": "Communication série et debug.",
+        "longHtml": "Interfaces de commandes, timing de réception UART, diagnostics série, buffers, trames et debug de communication optique."
+      },
+      "rs232rs485": {
+        "title": "RS232 / RS485",
+        "shortHtml": "Interfaces série industrielles.",
+        "longHtml": "Bases de communication industrielle pour liaisons filaires, stations de test et systèmes embarqués orientés production."
+      },
+      "spi": {
+        "title": "SPI",
+        "shortHtml": "Bus série synchrone haute vitesse.",
+        "longHtml": "Concepts de communication périphérique, transferts maître/esclave et intégration côté driver."
+      },
+      "can": {
+        "title": "Bases CAN",
+        "shortHtml": "Bus fiable pour systèmes embarqués et industriels.",
+        "longHtml": "IDs de messages, filtrage, timing et concepts de communication robuste entre dispositifs."
+      },
+      "i2c": {
+        "title": "I2C",
+        "shortHtml": "Bus deux fils pour capteurs et périphériques.",
+        "longHtml": "Adressage, comportement d'horloge, intégration capteurs et stabilité des drivers."
+      },
+      "modbus": {
+        "title": "Bases Modbus",
+        "shortHtml": "Protocole de communication industriel.",
+        "longHtml": "Concepts RTU/TCP, mapping registres et intégration d'équipements industriels."
+      },
+      "tcpip": {
+        "title": "TCP/IP",
+        "shortHtml": "Pile réseau pour systèmes connectés.",
+        "longHtml": "Sockets, adressage, flux HTTP/MQTT et fiabilité sur appareils connectés."
+      },
+      "mqtt": {
+        "title": "MQTT",
+        "shortHtml": "Messagerie légère pour télémétrie.",
+        "longHtml": "Conception des topics, publication télémétrie, systèmes de monitoring et communication IoT temps réel."
+      },
+      "httpWifi": {
+        "title": "HTTP / JSON",
+        "shortHtml": "Communication web pour objets IoT.",
+        "longHtml": "Dashboards appareils, payloads JSON, interfaces web et endpoints de monitoring."
+      },
+      "c": {
+        "title": "C/C++",
+        "shortHtml": "Programmation firmware embarqué.",
+        "longHtml": "Architecture firmware, BSP/drivers périphériques, interruptions, mémoire, registres et code embarqué orienté production."
+      },
+      "python": {
+        "title": "Python",
+        "shortHtml": "Automatisation, données et dashboards.",
+        "longHtml": "Visualisation télémétrie, outils série, logging, scripts de validation et interfaces Python."
+      },
+      "flaskSqlite": {
+        "title": "Flask / SQLite / Chart.js",
+        "shortHtml": "Stack dashboard pour monitoring industriel.",
+        "longHtml": "Services Flask, stockage SQLite et visualisation Chart.js pour monitoring machines et dashboards temps réel."
+      },
+      "matlab": {
+        "title": "MATLAB / Simulink",
+        "shortHtml": "Modélisation, analyse et contrôle.",
+        "longHtml": "Analyse de contrôle, traitement du signal, modélisation système, monitoring et analyse du four industriel."
+      },
+      "docklight": {
+        "title": "Docklight",
+        "shortHtml": "Outil de test communication série.",
+        "longHtml": "Utilisé pour setup protocole série, debug communication optique, commandes de test et diagnostics production."
+      },
+      "arduino-ide": {
+        "title": "Arduino IDE",
+        "shortHtml": "Environnement de prototypage rapide.",
+        "longHtml": "Gestion des cartes, bibliothèques, moniteur série et validation hardware rapide."
+      },
+      "stm32cubemx": {
+        "title": "STM32CubeMX",
+        "shortHtml": "Configuration périphériques et génération de code.",
+        "longHtml": "Clock trees, mapping de pins, configuration périphériques et scaffolding HAL."
+      },
+      "stm32cubeide": {
+        "title": "STM32CubeIDE / Programmer",
+        "shortHtml": "Développement, flash et debug STM32.",
+        "longHtml": "Builds, debug, flash, workflow STM32CubeProgrammer, configuration projet et intégration embarquée."
+      },
+      "ise": {
+        "title": "Xilinx ISE",
+        "shortHtml": "Suite de développement FPGA.",
+        "longHtml": "Synthèse, implémentation, timing et workflows de logique numérique."
+      },
+      "sensorData": {
+        "title": "Acquisition capteurs temps réel",
+        "shortHtml": "Température, vibration, courant, CO2, humidité, pression et GPS.",
+        "longHtml": "Échantillonnage capteurs, calibration, timing d'acquisition, horodatage et chemins de données fiables."
+      },
+      "wirelessComm": {
+        "title": "Communication sans fil",
+        "shortHtml": "Wi-Fi, RF/W-MBus et liaisons objets connectés.",
+        "longHtml": "Monitoring sans fil, validation RF/W-MBus, logique de reconnexion et visibilité distante."
+      },
+      "dashboard": {
+        "title": "Dashboards temps réel",
+        "shortHtml": "Visibilité opérateur pour machines et dispositifs.",
+        "longHtml": "Télémétrie, alertes, graphiques, état appareil, dashboards Chart.js et interfaces de monitoring."
+      },
+      "systemIntegration": {
+        "title": "Intégration matériel/logiciel",
+        "shortHtml": "Firmware, matériel, gateways et dashboards ensemble.",
+        "longHtml": "Intégration entre MCU, passerelles, capteurs, actionneurs, dashboards web et workflows de validation industrielle."
+      },
+      "productionValidation": {
+        "title": "Validation production",
+        "shortHtml": "Tests usine, diagnostics et contrôles de programmation.",
+        "longHtml": "Auto-tests LCD/rétroéclairage, LED, relais, boutons, tamper, CPL, diagnostics OK/erreur, configuration finale et sérialisation."
+      },
+      "smartMetering": {
+        "title": "Smart metering",
+        "shortHtml": "Firmware et validation compteur électrique STM32.",
+        "longHtml": "Métrologie STPM33, timing HSE/RTC, contrôle relais, gestion charges connectées, enregistrements Flash et validation CRC32."
+      }
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "body": "Projets académiques.",
+    "items": {
+      "industrial_iot": {
+        "title": "Supervision IoT de machines industrielles",
+        "flow": ["Capteurs", "ESP8266", "Raspberry Pi", "Interface Flask"],
+        "chips": ["ESP8266", "Raspberry Pi", "Flask", "SQLite"],
+        "shortHtml": "<p>J’ai relié des capteurs à un Raspberry Pi pour comparer la température, les vibrations et le courant des machines sur un tableau de bord local.</p>",
+        "longHtml": "<h3>Objectif</h3><p>Comment suivre l’état de plusieurs machines sans multiplier les contrôles manuels ?</p><h3>Mon rôle</h3><ul><li>J’ai relié les capteurs de température, de vibration et de courant à des cartes ESP8266/NodeMCU.</li><li>Une passerelle Raspberry Pi sous Linux centralise les mesures dans SQLite.</li><li>J’ai développé l’interface web avec Flask et les graphiques avec Chart.js.</li></ul><h3>Résultat</h3><p>Les mesures de chaque machine peuvent être comparées localement pendant les essais.</p>",
+        "imageAlt": "Une carte Raspberry Pi sur un plan de travail"
+      },
+      "drone_dashboard": {
+        "title": "Télémétrie de drone en temps réel",
+        "flow": ["Capteurs + GPS", "STM32 / ESP32", "Télémétrie", "Interface Python"],
+        "chips": ["STM32", "ESP32", "Python", "GPS"],
+        "shortHtml": "<p>J’ai réuni la position GPS et les mesures de CO₂, de température, d’humidité et de pression dans une interface Python de suivi en vol.</p>",
+        "longHtml": "<h3>Objectif</h3><p>Comment lire la télémétrie du drone et les données environnementales au même endroit ?</p><h3>Mon rôle</h3><ul><li>J’ai associé les données GPS aux relevés de CO₂, de température, d’humidité et de pression.</li><li>J’ai relié l’acquisition sur STM32 et ESP32 à une interface Python.</li></ul><h3>Résultat</h3><p>Le tableau de bord présente la position et les mesures en temps réel, sans attendre la fin du vol pour consulter les relevés.</p>",
+        "imageAlt": "Un drone DJI Mavic Pro en vol"
+      },
+      "furnace_control": {
+        "title": "Commande d’un four industriel",
+        "flow": ["Capteurs", "ESP32", "MQTT", "Actionneurs + MATLAB"],
+        "chips": ["ESP32", "MQTT", "MATLAB"],
+        "shortHtml": "<p>J’ai programmé un ESP32 pour piloter les actionneurs du four et transmettre les mesures par MQTT pour les analyser dans MATLAB.</p>",
+        "longHtml": "<h3>Objectif</h3><p>Comment commander le four et suivre ses mesures pendant le fonctionnement ?</p><h3>Mon rôle</h3><ul><li>J’ai programmé la lecture des capteurs et la commande des actionneurs sur ESP32.</li><li>J’ai intégré MQTT pour transmettre les mesures et relié les sorties du système à MATLAB.</li></ul><h3>Résultat</h3><p>Le prototype permet de rapprocher les commandes envoyées au four des mesures enregistrées.</p>",
+        "imageAlt": "Four en fonctionnement dans une fonderie"
+      },
+      "weather_station": {
+        "title": "Station météo connectée",
+        "flow": ["Capteurs", "NodeMCU", "Wi-Fi", "Interface web"],
+        "chips": ["NodeMCU", "HTTP", "Wi-Fi"],
+        "shortHtml": "<p>La station relève les conditions météo et transmet les mesures à une interface web que j’ai conçue pour les consulter en direct.</p>",
+        "longHtml": "<h3>Objectif</h3><p>Consulter les conditions météo à distance, sans avoir à brancher un ordinateur à la station.</p><h3>Mon rôle</h3><ul><li>J’ai programmé la carte NodeMCU pour lire les capteurs et transmettre les mesures par Wi-Fi.</li><li>J’ai développé l’interface web qui affiche les relevés en direct.</li></ul><h3>Résultat</h3><p>Les mesures de la station sont consultables depuis un navigateur.</p>",
+        "imageAlt": "Station météo sur une crête près d’Innsbruck"
+      },
+      "robot": {
+        "title": "Robot tout-terrain",
+        "flow": ["Détection", "ESP32", "Navigation", "Moteurs"],
+        "chips": ["ESP32", "Moteurs pas à pas", "Navigation"],
+        "shortHtml": "<p>Le robot détecte les obstacles sur son trajet. L’ESP32 ajuste la commande des moteurs pas à pas pour les contourner.</p>",
+        "longHtml": "<h3>Objectif</h3><p>Concevoir un robot mobile capable d’adapter sa trajectoire aux obstacles sans intervention humaine.</p><h3>Mon rôle</h3><ul><li>J’ai conçu la plateforme autour d’un ESP32 et programmé la commande des moteurs pas à pas.</li><li>J’ai relié les mesures des capteurs à la logique de navigation pour que le robot change de direction lorsqu’il détecte un obstacle.</li></ul><h3>Résultat</h3><p>Le prototype associe la détection des obstacles à la commande autonome du déplacement.</p>",
+        "imageAlt": "Petit robot à roues avec un capteur à ultrasons à l’avant"
+      }
+    }
+  },
+  "education": {
+    "title": "Formation",
+    "items": {
+      "eniso": {
+        "title": "Diplôme National d'Ingénieure en Génie Électronique Industrielle",
+        "html": "<p>Spécialisation : Systèmes embarqués et IoT. Projet de fin d'études soutenu avec mention Très Bien.</p>",
+        "place": "ENISo, École Nationale d'Ingénieurs de Sousse",
+        "startDate": "2023",
+        "endDate": "2026"
+      },
+      "ipein": {
+        "title": "Classes préparatoires en Physique et Chimie",
+        "html": "",
+        "place": "IPEI Nabeul",
+        "startDate": "2021",
+        "endDate": "2023"
+      }
+    }
+  },
+  "skill_tags": {
+    "iot_communication": "Communication IoT",
+    "embedded_firmware": "Firmware embarqué",
+    "real_time_data": "Données temps réel",
+    "agile": "Agile/Scrum",
+    "teamwork": "Travail d'équipe",
+    "problem_solving": "Résolution de problèmes",
+    "event_management": "Gestion d'événements",
+    "leadership": "Leadership",
+    "communication": "Communication",
+    "team_coordination": "Coordination d'équipe",
+    "project_management": "Gestion de projet",
+    "embedded_systems": "Systèmes embarqués",
+    "stm32": "STM32",
+    "c_programming": "C/C++",
+    "microcontroller_debugging": "Débogage MCU",
+    "real_time_processing": "Traitement temps réel",
+    "hardware_software_integration": "Intégration matériel/logiciel",
+    "smart_metering": "Smart metering",
+    "production_validation": "Validation production",
+    "factory_tests": "Tests usine",
+    "flash_crc": "Flash + CRC32",
+    "dlms": "DLMS/COSEM",
+    "g3plc": "G3-PLC",
+    "python": "Python"
+  }
+}
