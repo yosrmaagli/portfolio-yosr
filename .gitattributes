@@ -1,7 +1,8 @@
 * text=auto eol=lf
+# Vite copies the public files as-is. Preserve their original line endings.
+public/* text=auto eol=crlf
 *.png binary
 *.webp binary
 *.jpg binary
 *.woff2 binary
 *.pdf binary
-*.vcf text eol=crlf
